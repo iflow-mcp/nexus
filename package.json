@@ -1,5 +1,5 @@
 {
-  "name": "nexus-mcp",
+  "name": "@iflow-mcp/nexus",
   "version": "3.0.1",
   "description": "Nexus MCP server - Intelligent AI model search and discovery with OpenRouter integration",
   "main": "dist/index.js",
